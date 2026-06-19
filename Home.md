@@ -13,7 +13,7 @@ Welcome to the **ai0-video-creator** Wiki. For a streamlined reading experience,
 The full engineering and creative manual for international developer, covering environment bootstrapping, the five core workflows, embedded SQLite migrations, local ComfyUI WebSocket integrations, and localized native FFmpeg-powered compilation chains.
 
 
-<img width="100%" height="851" alt="截图 2026-06-20 04-48-46" src="https://github.com/user-attachments/assets/3db92401-4dc5-475c-8372-a9227215ac45" />
+<img width="100%" height="720" alt="截图 2026-06-20 04-48-46" src="https://github.com/user-attachments/assets/3db92401-4dc5-475c-8372-a9227215ac45" />
 <img width="100%" alt="截图 2026-06-19 20-56-34" src="https://github.com/user-attachments/assets/6543f573-e59b-46b5-981d-0b676b0f32d7" />
 <img width="100%"  alt="截图 2026-06-19 20-56-20" src="https://github.com/user-attachments/assets/edcd6133-e7c8-4f42-93e1-e9b51c20a9d0" />
 <img width="100%"  alt="截图 2026-06-19 20-56-15" src="https://github.com/user-attachments/assets/a4143dee-1b78-4fdf-a5ae-5c16e15896c9" />
